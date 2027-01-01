@@ -1,0 +1,27 @@
+2026-12-31 17:27:12 WARNING mayanagari_rp_bot Loaded DISCORD_TOKEN from the active virtual environment's .env; move this file to C:\Users\admin\Desktop\DiscodeBot\.env for a standard project setup.
+2026-12-31 17:27:12 INFO mayanagari_rp_bot Starting Mayanagari RP Bot for Mayanagari Life RP
+2026-12-31 17:27:12 INFO mayanagari_rp_bot discord.py 2.7.1; data directory: C:\Users\admin\Desktop\DiscodeBot
+2026-12-31 17:27:12 INFO discord.client logging in using static token
+2026-12-31 17:27:12 WARNING discord.ext.commands.bot Privileged message content intent is missing, commands may not work as expected.
+2026-12-31 17:27:14 INFO mayanagari_rp_bot No optional extensions found; using built-in bot features.
+2026-12-31 17:27:14 INFO mayanagari_rp_bot Synced 17 slash commands globally.
+2026-12-31 17:27:16 INFO discord.gateway Shard ID None has connected to Gateway (Session ID: 25c639acf0a914c6c75b13945fbf909d).
+2026-12-31 17:27:18 INFO mayanagari_rp_bot Mayanagari RP Bot is online for Mayanagari Life RP (Discord user ID 1512181751576002560).
+2027-01-01 20:26:07 WARNING mayanagari_rp_bot Loaded DISCORD_TOKEN from the active virtual environment's .env; move this file to C:\Users\admin\Desktop\DiscodeBot\.env for a standard project setup.
+2027-01-01 20:26:07 INFO mayanagari_rp_bot Starting Mayanagari RP Bot for Mayanagari Life RP
+2027-01-01 20:26:07 INFO mayanagari_rp_bot Starting Mayanagari RP Bot for Mayanagari Life RP
+2027-01-01 20:26:07 INFO mayanagari_rp_bot Starting Mayanagari RP Bot for Mayanagari Life RP
+2027-01-01 20:26:07 INFO mayanagari_rp_bot discord.py 2.7.1; data directory: C:\Users\admin\Desktop\DiscodeBot
+2027-01-01 20:26:07 INFO mayanagari_rp_bot discord.py 2.7.1; data directory: C:\Users\admin\Desktop\DiscodeBot
+2027-01-01 20:26:07 INFO discord.client logging in using static token
+2027-01-01 20:26:07 INFO discord.client logging in using static token
+2027-01-01 20:26:07 INFO discord.client logging in using static token
+2027-01-01 20:26:07 WARNING discord.ext.commands.bot Privileged message content intent is missing, commands may not work as expected.
+2027-01-01 20:26:07 WARNING discord.ext.commands.bot Privileged message content intent is missing, commands may not work as expected.
+2027-01-01 20:26:08 INFO mayanagari_rp_bot No optional extensions found; using built-in bot features.
+2027-01-01 20:26:08 INFO mayanagari_rp_bot No optional extensions found; using built-in bot features.
+2027-01-01 20:26:08 INFO mayanagari_rp_bot No optional extensions found; using built-in bot features.
+2027-01-01 20:26:08 WARNING discord.http We are being rate limited. PUT https://discord.com/api/v10/applications/1512181751576002560/commands responded with 429. Retrying in 29.96 seconds.
+2027-01-01 20:26:08 INFO mayanagari_rp_bot Synced 17 slash commands globally.
+2027-01-01 20:26:09 INFO discord.gateway Shard ID None has connected to Gateway (Session ID: 878dc5e16a1628cc9cc67dccaa0572a5).
+2027-01-01 20:26:12 INFO mayanagari_rp_bot Mayanagari RP Bot is online for Mayanagari Life RP (Discord user ID 1512181751576002560).
